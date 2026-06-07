@@ -10,3 +10,4 @@
 # 10:check if elelments in a list are unique if dublicate is found exit the loop and print the dublicate
 
 
+
